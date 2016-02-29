@@ -1,9 +1,9 @@
 API Document
 ====
 
-ドアの解錠
+ドアの解錠 [GET]
 ----
-URL
+#### URL
 ```
 http://sesame.local:10080/?data=[data]
 
@@ -13,7 +13,10 @@ http://sesame.local:10080/?data=[data]
 * major: iBeacon の minor 値（10進数）
 ```
 
-例
+#### レスポンス
+検討中
+
+#### 例
 
 |K|V|
 |:---|:---|
