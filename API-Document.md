@@ -13,10 +13,32 @@ http://sesame.local:10080/?data=[data]
 * major: iBeacon の minor 値（10進数）
 ```
 
-#### レスポンス
-検討中
+#### Response
+* **200 OK** 
+    - 認証成功
+    - このレスポンスが返ってきた場合は、ドアが開錠する
+    - body
+    ```
+    200 OK
+    ```
 
-#### 例
+* **400 Bad Request**
+    - パラメータ不足
+    - `data` がクエリストリングに含まれていない
+    - body
+    ```
+    400 Bad Request
+    ```
+
+* **403 Forbidden**
+    - 認証失敗
+    - 端末識別番号が一致しない、あるいは major, minor が一致していない
+    - body
+    ```
+    403 Forbidden
+    ```
+
+#### Example
 
 |K|V|
 |:---|:---|
