@@ -1,18 +1,25 @@
 ```
 # configure_edison --setup
-# rfkill unblock bluetooth
-# hciconfig hci0 up
 # vi /etc/opkg/base-feeds.conf
 src/gz all http://repo.opkg.net/edison/repo/all
 src/gz edison http://repo.opkg.net/edison/repo/edison
 src/gz core2-32 http://repo.opkg.net/edison/repo/core2-32
 
+# mkdir /home/root/boot-backup
+# cp -rp /boot/* /home/root/boot-backup/
+# umount /boot
+# mkfs.vfat -v -nboot -F16 /dev/mmcblk0p7
+# mount /boot
+# cp -rp /home/root/boot-backup/* /boot
+
 # opkg update
-# opkg upgrade nodejs
+# opkg upgrade
 # opkg install bluez5-dev
 # opkg install libusb-1.0-dev
 # opkg install git
 # npm install forever -g
+# rfkill unblock bluetooth
+# hciconfig hci0 up
 # ssh-keygen -t rsa -b 4096 -C factory4@cosmoway.net
 Generating public/private rsa key pair.
 Enter file in which to save the key (/home/root/.ssh/id_rsa): 
