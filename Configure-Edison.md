@@ -3,6 +3,10 @@
 # rfkill unblock bluetooth
 # hciconfig hci0 up
 # vi /etc/opkg/base-feeds.conf
+src/gz all http://repo.opkg.net/edison/repo/all
+src/gz edison http://repo.opkg.net/edison/repo/edison
+src/gz core2-32 http://repo.opkg.net/edison/repo/core2-32
+
 # opkg update
 # opkg upgrade nodejs
 # opkg install bluez5-dev
