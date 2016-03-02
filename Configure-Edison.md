@@ -13,6 +13,14 @@ src/gz core2-32 http://repo.opkg.net/edison/repo/core2-32
 # opkg install git
 # npm install forever -g
 # ssh-keygen -t rsa -b 4096 -C factory4@cosmoway.net
+Generating public/private rsa key pair.
+Enter file in which to save the key (/home/root/.ssh/id_rsa): 
+Created directory '/home/root/.ssh'.
+Enter passphrase (empty for no passphrase): 
+Enter same passphrase again: 
+Your identification has been saved in /home/root/.ssh/id_rsa.
+Your public key has been saved in /home/root/.ssh/id_rsa.pub.
+
 # cat ~/.ssh/id_rsa.pub
 # git clone git@github.com:cosmoway/sesame-edison.git
 # cd sesame-edison/
