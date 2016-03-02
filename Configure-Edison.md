@@ -10,6 +10,7 @@ src/gz core2-32 http://repo.opkg.net/edison/repo/core2-32
 # opkg update
 # opkg upgrade nodejs
 # opkg install bluez5-dev
+# opkg install libusb-1.0-dev
 # opkg install git
 # npm install forever -g
 # ssh-keygen -t rsa -b 4096 -C factory4@cosmoway.net
