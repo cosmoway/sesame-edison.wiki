@@ -41,12 +41,7 @@ Your public key has been saved in /home/root/.ssh/id_rsa.pub.
 
 #!/bin/sh
 
-/usr/bin/node /usr/bin/forever start \
-  -p /var/run/forever \
-  --pidfile /var/run/node-app.pid \
-  -l /var/log/node-app.log -a \
-  -d /home/root/sesame-edison/ \
-  /home/root/sesame-edison/server.js
+forever --workingDir /home/root/sesame-edison/ /home/root/sesame-edison/server.js
 
 # chmod 755 /etc/rc.local
 # ln -s /home/root /root
